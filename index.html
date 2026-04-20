@@ -1,0 +1,310 @@
+<!doctype html>
+    <html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/x-icon" href="/favicon.ico" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title id="doc-title">HabnetRE-CMS - Virtual Hotel CMS Platform</title>
+    <meta name="description" content="HabnetRE-CMS - A modern virtual hotel CMS platform. Meet friends, decorate your room, and have fun!" />
+    <meta name="keywords" content="habnetre-cms, cms, virtual hotel, hotel game, social game, online game" />
+    <meta name="author" content="HabnetRE-CMS" />
+    <meta name="robots" content="index,follow" />
+    <meta name="googlebot" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1" />
+    <meta name="bingbot" content="index,follow" />
+    <meta name="theme-color" content="#0a0a0a" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    
+    <!-- Cache Headers -->
+    <meta http-equiv="Cache-Control" content="public, max-age=31536000">
+    <meta http-equiv="Expires" content="31536000">
+    
+    <!-- Preconnect for performance -->
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+    <link rel="preconnect" href="https://challenges.cloudflare.com">
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    
+    <!-- Favicons -->
+    <link rel="icon" type="image/x-icon" href="/favicon.ico" />
+    <link rel="apple-touch-icon" href="/habnet_logo.png" />
+    <!-- Open Graph -->
+    <meta property="og:title" content="HabnetRE-CMS - Virtual Hotel CMS Platform" />
+    <meta property="og:description" content="HabnetRE-CMS - A modern virtual hotel CMS platform. Meet friends, decorate your room, and have fun!" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="/" />
+    <meta property="og:site_name" content="HabnetRE-CMS" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:locale:alternate" content="en_US" />
+    <meta property="og:image" content="/habnet_logo.png" />
+    <meta property="og:image:alt" content="HabnetRE-CMS" />
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:site" content="" />
+    <meta name="twitter:creator" content="" />
+    <meta name="twitter:title" content="HabnetRE-CMS - Virtual Hotel CMS Platform" />
+    <meta name="twitter:description" content="HabnetRE-CMS - A modern virtual hotel CMS platform. Meet friends, decorate your room, and have fun!" />
+    <meta name="twitter:image" content="/habnet_logo.png" />
+    <script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
+    <script type="application/ld+json" id="ld-json-website">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "name": "HabnetRE-CMS",
+        "url": "/",
+        "inLanguage": "tr-TR",
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": "/search?q={search_term_string}",
+          "query-input": "required name=search_term_string"
+        }
+      }
+    </script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css" integrity="sha512-5Hs3dF2AEPkpNAR7UiOHba+lRSJNeM2ECkwxUIxC1Q/FLycGTbNapWXB4tP889k5T5Ju8fs4b1P5z/iB4nMfSQ==" crossorigin="anonymous" referrerpolicy="no-referrer" media="print" onload="this.media='all'">
+    <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css"></noscript>
+    <!-- If JS is disabled (or bots that don't execute JS), hide the full-screen loader to prevent blocking content discovery -->
+    <noscript><style>#initial-loading{display:none!important}</style></noscript>
+    <script>
+      (function () {
+        try {
+          var savedTheme = localStorage.getItem('theme');
+          if (savedTheme === 'light') {
+            document.documentElement.classList.add('theme-light');
+          }
+        } catch (e) {}
+      })();
+    </script>
+    <style>
+      html {
+        --bg: #0a0a0a;
+        --text: #ffffff;
+        --muted: #9ca3af;
+        --spinner-track: rgba(255, 255, 255, 0.1);
+        --spinner-accent: #3b82f6;
+        --dot: #3b82f6;
+      }
+      html.theme-light {
+        --bg: #f8fafc;
+        --text: #0f172a;
+        --muted: #475569;
+        --spinner-track: rgba(15, 23, 42, 0.1);
+        --spinner-accent: #2563eb;
+        --dot: #2563eb;
+      }
+      /* Initial loading styles - prevents white flash */
+      body {
+        margin: 0;
+        padding: 0;
+        background-color: var(--bg) !important;
+        color: var(--text);
+        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', sans-serif;
+      }
+      
+      #root {
+        min-height: 100vh;
+        background-color: var(--bg);
+      }
+      
+      /* Loading animation for initial load */
+      .initial-loading {
+        position: fixed;
+        inset: 0;
+        background-color: var(--bg);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        z-index: 9999;
+      }
+      
+      .initial-loading-content {
+        text-align: center;
+      }
+      
+      .initial-loading-logo {
+        margin: 0 auto 16px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+      
+      .initial-loading-spinner {
+        width: 48px;
+        height: 48px;
+        border: 4px solid var(--spinner-track);
+        border-top: 4px solid var(--spinner-accent);
+        border-radius: 50%;
+        animation: spin 1s linear infinite;
+        margin: 0 auto;
+      }
+      
+      @keyframes spin {
+        0% { transform: rotate(0deg); }
+        100% { transform: rotate(360deg); }
+      }
+      
+      .initial-loading-dots {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 4px;
+        margin-top: 16px;
+      }
+      
+      .initial-loading-dot {
+        width: 8px;
+        height: 8px;
+        background-color: var(--dot);
+        border-radius: 50%;
+        animation: bounce 1.4s ease-in-out infinite both;
+      }
+      .initial-loading-content h1 { color: var(--text) !important; }
+      .initial-loading-content p { color: var(--muted) !important; }
+      /* Dark mode: ensure loading logo is visible (disable blend) */
+      html:not(.theme-light) #initial-logo {
+        mix-blend-mode: normal !important;
+      }
+      
+      .initial-loading-dot:nth-child(1) { animation-delay: -0.32s; }
+      .initial-loading-dot:nth-child(2) { animation-delay: -0.16s; }
+      .initial-loading-dot:nth-child(3) { animation-delay: 0s; }
+      
+      @keyframes bounce {
+        0%, 80%, 100% { transform: scale(0); }
+        40% { transform: scale(1); }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Initial loading screen -->
+    <div id="initial-loading" class="initial-loading">
+      <div class="initial-loading-content">
+        <div class="initial-loading-logo">
+          <img src="/habnet_logo.png" alt="HabnetRE-CMS Logo" class="logo-no-bg" id="initial-logo">
+        </div>
+        <h1 id="initial-title" style="color: white; font-size: 24px; font-weight: bold; margin: 0 0 8px 0;">HabnetRE-CMS</h1>
+        <p id="initial-loading-text" style="color: #9ca3af; font-size: 14px; margin: 0 0 24px 0;">Yükleniyor...</p>
+        <div class="initial-loading-spinner"></div>
+        <div class="initial-loading-dots">
+          <div class="initial-loading-dot"></div>
+          <div class="initial-loading-dot"></div>
+          <div class="initial-loading-dot"></div>
+        </div>
+      </div>
+    </div>
+    
+    <div id="root"></div>
+    <script type="module">
+      const env = import.meta.env;
+      try { window.__env__ = { VITE_HOTEL_NAME: env.VITE_HOTEL_NAME, VITE_LOGO_URL: env.VITE_LOGO_URL }; } catch {}
+      function setMetaName(name, content) {
+        if (!content) return;
+        try {
+          let tag = document.querySelector(`meta[name="${name}"]`);
+          if (!tag) { tag = document.createElement('meta'); tag.setAttribute('name', name); document.head.appendChild(tag); }
+          tag.setAttribute('content', content);
+        } catch {}
+      }
+      function setMetaProperty(property, content) {
+        if (!content) return;
+        try {
+          let tag = document.querySelector(`meta[property="${property}"]`);
+          if (!tag) { tag = document.createElement('meta'); tag.setAttribute('property', property); document.head.appendChild(tag); }
+          tag.setAttribute('content', content);
+        } catch {}
+      }
+      function ensureLinkRel(rel, href) {
+        if (!href) return;
+        try {
+          let link = document.querySelector(`link[rel="${rel}"]`);
+          if (!link) { link = document.createElement('link'); link.setAttribute('rel', rel); document.head.appendChild(link); }
+          link.setAttribute('href', href);
+        } catch {}
+      }
+      function setJsonLd(id, data) {
+        try {
+          let script = document.getElementById(id);
+          if (!script) { script = document.createElement('script'); script.type = 'application/ld+json'; script.id = id; document.head.appendChild(script); }
+          script.textContent = JSON.stringify(data);
+        } catch {}
+      }
+      const getLang = () => {
+        try {
+          const saved = localStorage.getItem('i18n:lang');
+          if (saved === 'tr' || saved === 'en') return saved;
+        } catch {}
+        return 'tr';
+      };
+      const translations = {
+        tr: {
+          titleSuffix: 'Arkadaş edin, eğlenceye katıl, fark edil!',
+          loading: 'Yükleniyor...',
+          description: "HabnetRE-CMS'e hoş geldiniz! Arkadaşlarınızla buluşun, odanızı dekore edin ve eğlenceli aktiviteler yapın."
+        },
+        en: {
+          titleSuffix: 'Virtual Hotel Game',
+          loading: 'Loading...',
+          description: 'Welcome to the virtual hotel game! Meet friends, decorate your room, and have fun.'
+        }
+      };
+      const lang = getLang();
+      const t = (k) => (translations[lang] && translations[lang][k]) || translations.en[k] || k;
+      const appName = env.VITE_HOTEL_NAME || 'HabnetRE-CMS';
+      const seoTitle = env.VITE_SEO_TITLE || `${appName} - ${t('titleSuffix')}`;
+      const seoDesc = env.VITE_SEO_DESCRIPTION || t('description').replace('{app}', appName);
+      const keywords = env.VITE_SEO_KEYWORDS || 'habnetre-cms, cms, virtual hotel, hotel game, social game, online game';
+      const author = env.VITE_SEO_AUTHOR || appName;
+      const canonical = env.VITE_CANONICAL_URL || (typeof location !== 'undefined' ? `${location.origin}/` : '/');
+      const themeColor = env.VITE_THEME_COLOR || (document.documentElement.classList.contains('theme-light') ? '#f8fafc' : '#0a0a0a');
+      const ogType = env.VITE_OG_TYPE || 'website';
+      const ogLocale = env.VITE_OG_LOCALE || (lang === 'tr' ? 'tr_TR' : 'en_US');
+      const logoUrl = (typeof env.VITE_OG_IMAGE === 'string' && env.VITE_OG_IMAGE) ? env.VITE_OG_IMAGE : (typeof env.VITE_LOGO_URL === 'string' && env.VITE_LOGO_URL ? env.VITE_LOGO_URL : '/habnet_logo.png');
+      const twitterCard = env.VITE_TWITTER_CARD || 'summary_large_image';
+      const twitterSite = env.VITE_TWITTER_SITE || '';
+      const twitterCreator = env.VITE_TWITTER_CREATOR || '';
+      const faviconUrl = env.VITE_FAVICON || '';
+      try { document.title = seoTitle; } catch {}
+      setMetaName('description', seoDesc);
+      setMetaName('keywords', keywords);
+      setMetaName('author', author);
+      setMetaName('robots', env.VITE_ROBOTS || 'index,follow');
+      setMetaName('theme-color', themeColor);
+      ensureLinkRel('canonical', canonical);
+      if (faviconUrl) ensureLinkRel('icon', faviconUrl);
+      setMetaProperty('og:title', seoTitle);
+      setMetaProperty('og:description', seoDesc);
+      setMetaProperty('og:type', ogType);
+      setMetaProperty('og:url', canonical);
+      setMetaProperty('og:site_name', appName);
+      setMetaProperty('og:locale', ogLocale);
+      setMetaProperty('og:image', logoUrl);
+      setMetaProperty('og:image:alt', appName);
+      setMetaName('twitter:card', twitterCard);
+      setMetaName('twitter:site', twitterSite);
+      setMetaName('twitter:creator', twitterCreator);
+      setMetaName('twitter:title', seoTitle);
+      setMetaName('twitter:description', seoDesc);
+      setMetaName('twitter:image', logoUrl);
+      setJsonLd('ld-json-website', {
+        '@context': 'https://schema.org',
+        '@type': 'WebSite',
+        name: appName,
+        url: canonical,
+        inLanguage: lang === 'tr' ? 'tr-TR' : 'en-US',
+        potentialAction: {
+          '@type': 'SearchAction',
+          target: `${canonical}search?q={search_term_string}`,
+          'query-input': 'required name=search_term_string'
+        }
+      });
+      // Initial loader texts
+      try {
+        const titleEl = document.getElementById('initial-title');
+        if (titleEl) titleEl.textContent = appName;
+        const loadingEl = document.getElementById('initial-loading-text');
+        if (loadingEl) loadingEl.textContent = t('loading');
+        const logoEl = document.getElementById('initial-logo');
+        if (logoEl && typeof env.VITE_LOGO_URL === 'string') logoEl.src = env.VITE_LOGO_URL;
+      } catch {}
+    </script>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
