@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+
+# Host and Sitemap should be configured via environment variables or build process
+# Host: yourdomain.com
+# Sitemap: https://yourdomain.com/sitemap.xml
+
+
